@@ -1,0 +1,171 @@
+body {
+    box-sizing: border-box;
+    min-height: 100vh;
+    margin: 0;
+    padding: 1rem;
+    border: 24px solid white;
+    box-shadow: inset 0 0 0 2px black;
+    background-color: #736b58;
+    font-size: calc(1rem + 2px);
+    font-family: "Roboto", "Times New Roman", serif;
+    color: white;
+}
+
+.page-header {
+    position: relative;
+    --header-background-image: url("../assets/Terraria background.jpg");
+    display: flex;
+    min-height: 300px;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    background-color: #4a4437;
+    background-image: var(--header-background-image);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-size: clamp(3rem, 8vw, 6rem);
+    font-family: "Lora", serif;
+    color: white;
+    text-align: center;
+    width: 100%;
+    margin: -1rem -1rem 0;
+}
+
+.page-header a {
+    color: inherit;
+}
+
+.header-links {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    display: flex;
+    gap: 1rem;
+    font-size: 1.125rem;
+}
+
+.page-top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.tableau-container {
+    width: 100%;
+    max-width: 850px;
+    margin: 1.5rem auto 0;
+}
+
+.tableau-title {
+    margin: 0 0 0.75rem;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+.tableauPlaceholder {
+    width: 100%;
+    max-width: 850px;
+}
+
+.back-to-top {
+    display: block;
+    width: max-content;
+    margin: 1.5rem auto 0;
+    padding: 0.75rem 1rem;
+    border-radius: 6px;
+    background: #3a3a3c;
+    color: white;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.back-to-top:hover {
+    background: #538d4e;
+}
+
+.progression-layout {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2.5rem;
+    width: 100%;
+}
+
+.boss-progression {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    align-items: start;
+    justify-content: center;
+    gap: 1rem 1.5rem;
+    flex: 0 0 auto;
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    padding-left: 2.5rem;
+}
+
+.boss-progression > li {
+    font-size: calc(1.75rem + 2px);
+    font-family: Georgia, serif;
+}
+
+.boss-progression > li:first-child {
+    position: relative;
+    left: -20px;
+}
+
+.boss-progression > li:nth-child(2) {
+    position: relative;
+    left: 20px;
+}
+
+.boss-toggle {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    cursor: pointer;
+    font: inherit;
+    text-align: left;
+}
+
+.boss-toggle::after {
+    content: " [-]";
+    font-size: 0.75em;
+}
+
+.boss-toggle[aria-expanded="false"]::after {
+    content: " [+]";
+}
+
+.boss-category > ul {
+    font-size: calc(1.125rem + 2px);
+    font-family: "Spectral", serif;
+}
+
+.boss-photo {
+    display: block;
+    width: 112px;
+    height: 112px;
+    margin: 0.5rem 0 1rem;
+    object-fit: contain;
+}
+
+.video-embed {
+    display: block;
+    width: min(85vw, 760px);
+    aspect-ratio: 16 / 9;
+    border: 0;
+}
+
+@media (max-width: 800px) {
+    .boss-progression {
+        grid-template-columns: 1fr;
+    }
+
+    .video-embed {
+        width: min(100%, 720px);
+    }
+}

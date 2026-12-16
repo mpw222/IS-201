@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>From-Scratch</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&amp;family=Spectral:wght@400;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/fromscratch.css">
+</head>
+<body>
+    <div class="page-top" id="page-top">
+        <header class="page-header">
+            <nav class="header-links" aria-label="Page links">
+                <a href="index.html">Resume</a>
+                <a href="wordle.html">Wordle</a>
+            </nav>
+            <a href="https://terraria.wiki.gg/wiki/Bosses">Terraria Boss Progression</a>
+        </header>
+        <div class="progression-layout">
+            <ol class="boss-progression">
+                <li>
+                    <div class="boss-category">
+                        <button class="boss-toggle" type="button" aria-expanded="true" aria-controls="pre-hardmode-list">Pre-Hardmode Bosses</button>
+                        <ul id="pre-hardmode-list" aria-hidden="false">
+                            <li>King Slime (Optional) <img class="boss-photo" src="assets/Pre-Hardmode/KingSlime.png" alt="King Slime"></li>
+                            <li>Deerclops (Optional) <img class="boss-photo" src="assets/Pre-Hardmode/Deerclops.png" alt="Deerclops"></li>
+                            <li>Eye of Cthulhu <img class="boss-photo" src="assets/Pre-Hardmode/EyeofCthulhu.png" alt="Eye of Cthulhu"></li>
+                            <li>Brain of Cthulhu or Eater of Worlds
+                                <img class="boss-photo" src="assets/Pre-Hardmode/BrainofCthulhu.png" alt="Brain of Cthulhu">
+                                <img class="boss-photo" src="assets/Pre-Hardmode/EaterofWorlds.png" alt="Eater of Worlds">
+                            </li>
+                            <li>Queen Bee (Optional) <img class="boss-photo" src="assets/Pre-Hardmode/QueenBee.png" alt="Queen Bee"></li>
+                            <li>Skeletron <img class="boss-photo" src="assets/Pre-Hardmode/Skeletron.png" alt="Skeletron"></li>
+                            <li>Wall of Flesh <img class="boss-photo" src="assets/Pre-Hardmode/WallofFlesh.jpg" alt="Wall of Flesh"></li>
+                        </ul>
+                    </div>
+                </li>
+                <li>
+                    <div class="boss-category">
+                        <button class="boss-toggle" type="button" aria-expanded="true" aria-controls="hardmode-list">Hardmode Bosses</button>
+                        <ul id="hardmode-list" aria-hidden="false">
+                            <li>Queen Slime (Optional) <img class="boss-photo" src="assets/Hardmode/QueenSlime.jpg" alt="Queen Slime"></li>
+                            <li>The Twins <img class="boss-photo" src="assets/Hardmode/TheTwins.png" alt="The Twins"></li>
+                            <li>The Destroyer <img class="boss-photo" src="assets/Hardmode/TheDestroyer.jpg" alt="The Destroyer"></li>
+                            <li>Skeletron Prime <img class="boss-photo" src="assets/Hardmode/SkeletronPrime.png" alt="Skeletron Prime"></li>
+                            <li>Plantera <img class="boss-photo" src="assets/Hardmode/Plantera.jpg" alt="Plantera"></li>
+                            <li>Golem <img class="boss-photo" src="assets/Hardmode/Golem.png" alt="Golem"></li>
+                            <li>Duke Fishron (Optional) <img class="boss-photo" src="assets/Hardmode/DukeFishron.png" alt="Duke Fishron"></li>
+                            <li>Empress of Light (Optional) <img class="boss-photo" src="assets/Hardmode/EmpressofLight.png" alt="Empress of Light"></li>
+                            <li>Lunatic Cultist <img class="boss-photo" src="assets/Hardmode/LunaticCultist.png" alt="Lunatic Cultist"></li>
+                            <li>Moon Lord <img class="boss-photo" src="assets/Hardmode/MoonLord.jpg" alt="Moon Lord"></li>
+                        </ul>
+                    </div>
+                </li>
+            </ol>
+            <iframe
+                class="video-embed"
+                src="https://www.youtube.com/embed/1s_6kHKDqNw?start=8"
+                title="Terraria Boss Progression video"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+        <div class="tableau-container">
+            <h2 class="tableau-title">Damage Per Second for Each Weapon</h2>
+        <div class='tableauPlaceholder' id='viz1797453274435' style='position: relative'><noscript>
+            <a href='#'><img alt='Dashboard 1 ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Te&#47;TerrariaWeaponDps&#47;Dashboard1&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz' style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='TerrariaWeaponDps&#47;Dashboard1' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Te&#47;TerrariaWeaponDps&#47;Dashboard1&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /></object></div>
+        <script type='text/javascript'>
+            var divElement = document.getElementById('viz1797453274435');
+            var vizElement = divElement.getElementsByTagName('object')[0];
+            if (divElement.offsetWidth > 800) {
+                vizElement.style.minWidth = '420px';
+                vizElement.style.maxWidth = '850px';
+                vizElement.style.width = '100%';
+                vizElement.style.minHeight = '587px';
+                vizElement.style.maxHeight = '887px';
+                vizElement.style.height = (divElement.offsetWidth * 0.75) + 'px';
+            } else if (divElement.offsetWidth > 500) {
+                vizElement.style.minWidth = '420px';
+                vizElement.style.maxWidth = '850px';
+                vizElement.style.width = '100%';
+                vizElement.style.minHeight = '587px';
+                vizElement.style.maxHeight = '887px';
+                vizElement.style.height = (divElement.offsetWidth * 0.75) + 'px';
+            } else {
+                vizElement.style.width = '100%';
+                vizElement.style.height = '927px';
+            }
+            var scriptElement = document.createElement('script');
+            scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+            vizElement.parentNode.insertBefore(scriptElement, vizElement);
+        </script>
+            <a class="back-to-top" href="#page-top">Back to Top</a>
+        </div>
+    </div>
+    <script src="js/fromscratch.js"></script>
+</body>
+</html>
